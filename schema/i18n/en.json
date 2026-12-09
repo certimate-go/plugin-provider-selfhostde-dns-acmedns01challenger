@@ -1,0 +1,8 @@
+{
+  "plugin.selfhostde-dns.name": "SelfHost.(de|eu) (DEPRECATED)",
+  "plugin.selfhostde-dns.description": "ACME DNS-01 via SelfHost.(de|eu) (DEPRECATED).",
+  "plugin.selfhostde-dns.access.username": "Username",
+  "plugin.selfhostde-dns.access.password": "Password",
+  "plugin.selfhostde-dns.access.recordsMapping": "Record IDs mapping with domains (ex: example.com:123:456,example.org:789,foo.example.com:147)",
+  "plugin.selfhostde-dns.config.httpTimeout": "API request timeout in seconds"
+}

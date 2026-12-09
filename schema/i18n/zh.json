@@ -1,0 +1,8 @@
+{
+  "plugin.selfhostde-dns.name": "SelfHost.(de|eu)（已弃用）",
+  "plugin.selfhostde-dns.description": "通过 SelfHost.(de|eu)（已弃用） 完成 ACME DNS-01 验证。",
+  "plugin.selfhostde-dns.access.username": "用户名",
+  "plugin.selfhostde-dns.access.password": "密码",
+  "plugin.selfhostde-dns.access.recordsMapping": "记录 映射",
+  "plugin.selfhostde-dns.config.httpTimeout": "HTTP 超时"
+}

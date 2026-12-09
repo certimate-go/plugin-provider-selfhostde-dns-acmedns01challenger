@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "selfhostde-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.selfhostde-dns.access.username",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.selfhostde-dns.access.password",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "recordsMapping",
+        "valueType": "text",
+        "labelKey": "plugin.selfhostde-dns.access.recordsMapping",
+        "required": true
+      }
+    ]
+  }
+}

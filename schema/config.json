@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "selfhostde-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.selfhostde-dns.config.httpTimeout"
+      }
+    ]
+  }
+}
